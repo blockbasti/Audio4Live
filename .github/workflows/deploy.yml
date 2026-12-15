@@ -42,7 +42,7 @@ jobs:
 
       - name: Audit URLs using Lighthouse
         continue-on-error: true
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           runs: 2
           urls: |
